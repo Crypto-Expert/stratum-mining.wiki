@@ -5,7 +5,7 @@ Please use this as a guide on how get things to work but keep in mind that thing
 
 
 # Coin Daemon
-This version of stratum is designed with ease of use and cross compatability in mind. As such it currently works with SHA256 and Scrypt (Pure POW) coins. If a coin daemon hant been compiled then follow the below instructions
+This version of stratum is designed with ease of use and cross compatability in mind. As such it currently works with SHA256 and Scrypt (Both POW/POS and ones like OSC with tx message support) coins. If a coin daemon hant been compiled then follow the below instructions
 
 ## Requirements
 
