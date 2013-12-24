@@ -117,7 +117,7 @@ DB_MYSQL_DBNAME = 'pooldb'
 DB_MYSQL_USER = 'pooldb'
 DB_MYSQL_PASS = '**empty**'
 
-#This is set to 20 to match MPOS and MMCFE's difficulty of 20
+#This is set to 16 to match MPOS and MMCFE's difficulty of 20
 POOL_TARGET = 16			# Pool-wide difficulty target int >= 1
 
 # When being used with the MPOS Frontend this helps to ensure that every block gets the correct share assigned to the block
