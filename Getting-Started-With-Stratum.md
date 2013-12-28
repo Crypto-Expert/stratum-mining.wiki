@@ -71,10 +71,10 @@ git submodule update
 cd externals/litecoin_scrypt
 python setup.py install
 
-cd externals/stratum
+cd ../stratum
 python setup.py install
 
-cd externals/stratum-mining-proxy
+cd ../stratum-mining-proxy
 python setup.py install
 ```
 
