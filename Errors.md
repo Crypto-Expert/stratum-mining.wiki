@@ -20,7 +20,7 @@ The miner is quite far from the server or latency is affecting the connection to
 
 This means the coin code is old and does not yet support the now standard submitblock code. Ask the devs to add it in. until then stratum will use GetBlockTemplate Mode:Submit
 
-# Stratum Import Error
+# Stratum Import Error & Stratum not listening on configured port (connection refused)
 * `from autobahn.websocket import WebSocketServerProtocol, WebSocketServerFactory
 exceptions.ImportError: cannot import name WebSocketServerProtocol`
 
