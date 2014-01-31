@@ -4,7 +4,7 @@ We need to fetch `stratum-mining` and some additional code for a `stratum` imple
 
 ```
 git clone https://github.com/Tydus/litecoin_scrypt.git
-git clone https://github.com/ahmedbodi/stratum-mining.git
+git clone https://github.com/Crypto-Expert/stratum-mining.git
 git clone https://github.com/ahmedbodi/stratum.git
 ```
 
