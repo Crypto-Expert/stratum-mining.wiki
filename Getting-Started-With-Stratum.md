@@ -22,8 +22,7 @@ git submodule update
 cd externals/litecoin_scrypt
 sudo python setup.py install
 
-cd ~
-cd stratum-mining/externals/stratum
+cd ~/stratum
 sudo python setup.py install
 ```
 
