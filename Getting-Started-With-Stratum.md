@@ -12,14 +12,14 @@ That covers the download. Lets go ahead and prepare the software!
 
 ## Installation
 
-We need to install `litecoin_scrypt` and `stratum`:
+We need to install `litecoin_scrypt` and `stratum` (assuming you are working in your home directory):
 
 ```
-cd stratum-mining
+cd ~/stratum-mining
 git submodule init
 git submodule update
 
-cd externals/litecoin_scrypt
+cd ~/litecoin_scrypt
 sudo python setup.py install
 
 cd ~/stratum
