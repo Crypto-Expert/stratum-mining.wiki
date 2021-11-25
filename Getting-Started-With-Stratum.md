@@ -12,7 +12,7 @@ That covers the download. Lets go ahead and prepare the software!
 
 ## Installation
 
-We need to install `litecoin_scrypt` and `stratum` (assuming you are working in your home directory):
+We need to install [**litecoin_scrypt**](https://linkify.me/CRVABPT) and `stratum` (assuming you are working in your home directory):
 
 ```
 cd ~/stratum-mining
